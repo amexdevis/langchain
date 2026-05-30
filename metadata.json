@@ -1,0 +1,6 @@
+{
+  "name": "LeadForge",
+  "description": "AI-Powered Lead Generation & Enrichment Platform. Find, score, and personalize outreach for high-quality B2B leads using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
